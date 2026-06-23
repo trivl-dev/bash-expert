@@ -1,16 +1,13 @@
 ---
 name: bash-expert
 description: >
-  Develop, review, and refactor bash/shell scripts following Google's Shell
-  Style Guide (https://google.github.io/styleguide/shellguide.html) plus
-  industry best practices. Integrates shellcheck (static analysis), shfmt
-  (Google-style auto-formatting), and bash -n (syntax check). Use this skill
-  whenever the user creates, edits, reviews, refactors, or debugs .sh/.bash
-  files, asks about shell scripting conventions, mentions deployment/backup/
-  automation/migration scripts, asks to set up shellcheck/shfmt, or wants
-  bash code reviewed for bugs and style. Also use it when the user pastes a
-  shell snippet and asks "is this OK?" or "what's wrong with this?" — even
-  if they don't explicitly mention the bash skill by name.
+  Expert for Bash/Shell scripting, CLI tool development, and automation tasks.
+  Enforces Google Shell Style Guide, POSIX compliance, and industry best practices.
+  Provides integrated workflows for static analysis (shellcheck), auto-formatting (shfmt),
+  syntax checking (bash -n), and unit testing (bats-core).
+  TRIGGER THIS SKILL whenever the user: creates, edits, reviews, refactors, or debugs
+  .sh/.bash files; asks about shell conventions; mentions CI/CD, deployment, backup,
+  or server automation scripts; or pastes shell snippets asking for a review or fixes.
 license: Apache-2.0
 compatibility: >
   Requires bash 4.0 or newer. Optional but strongly recommended tools:
