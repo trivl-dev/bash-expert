@@ -1,0 +1,40 @@
+# EditorConfig is awesome: https://EditorConfig.org
+# Used by shfmt to determine formatting options
+# https://github.com/mvdan/sh/wiki/EditorConfig
+
+root = true
+
+[*]
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+
+[*.sh]
+indent_style = space
+indent_size = 2
+shell_variant = bash
+simplify = true
+binary_next_line = true
+switch_case_indent = true
+# space_redirects = true        # optional — Google's guide does not require
+# function_next_line = true     # optional
+
+[*.bash]
+indent_style = space
+indent_size = 2
+shell_variant = bash
+simplify = true
+binary_next_line = true
+switch_case_indent = true
+
+[*.bats]
+indent_style = space
+indent_size = 2
+shell_variant = bats
+simplify = true
+binary_next_line = true
+switch_case_indent = true
+
+# Makefiles always use tabs
+[Makefile]
+indent_style = tab
